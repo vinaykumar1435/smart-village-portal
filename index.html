@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Smart Village Portal for H. Muravani (హెచ్. మురవని) — digital citizen services, announcements, grievance tracking, and local directory.">
-  <title>H. Muravani — Smart Village Portal</title>
+  <meta name="description" content="Smart H Muravani — official-source village information portal for H. Muravani (Hissara Murvari), Pedda Kadubur Mandal, Kurnool District, Andhra Pradesh (PIN 518323).">
+  <title>Smart H Muravani — Village Information Portal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -18,11 +18,10 @@
     <div class="container utility-inner">
       <div class="utility-info">
         <span class="status-dot" aria-hidden="true"></span>
-        <span data-i18n="utility.tagline">H. Muravani Gram Panchayat · MDR 117 Corridor</span>
+        <span data-i18n="utility.tagline">H. Muravani · Pedda Kadubur Mandal · Kurnool District, AP · PIN 518323</span>
       </div>
       <div class="utility-actions">
         <span id="liveClock" class="utility-clock" aria-live="off"></span>
-        <span class="utility-hours" data-i18n="utility.hours">Office: Mon–Sat, 9:30 AM – 5:00 PM</span>
         <button type="button" id="themeToggle" class="theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode">
           <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
@@ -42,7 +41,7 @@
   <!-- Main Navigation -->
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="#home" class="brand" aria-label="H. Muravani Smart Village Portal home">
+      <a href="#home" class="brand" aria-label="Smart H Muravani home">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M3 10.5L12 3l9 7.5"></path>
@@ -51,8 +50,8 @@
           </svg>
         </span>
         <span class="brand-text">
-          <strong>H. Muravani</strong>
-          <small>హెచ్. మురవని · Smart Village</small>
+          <strong>Smart H Muravani</strong>
+          <small>హెచ్. మురవని · Kurnool, AP</small>
         </span>
       </a>
 
@@ -64,20 +63,20 @@
 
       <nav id="navMenu" class="site-nav" aria-label="Primary navigation">
         <a href="#home" class="nav-link active" data-i18n="nav.home">Home</a>
+        <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+        <a href="#schemes" class="nav-link" data-i18n="nav.schemes">Schemes</a>
+        <a href="#electricity" class="nav-link" data-i18n="nav.electricity">Electricity Updates</a>
+        <a href="#notices" class="nav-link" data-i18n="nav.notices">News</a>
+        <a href="#contacts" class="nav-link" data-i18n="nav.contacts">Contacts</a>
         <a href="#services" class="nav-link" data-i18n="nav.services">Services</a>
-        <a href="#population" class="nav-link" data-i18n="nav.population">Population</a>
-        <a href="#community" class="nav-link" data-i18n="nav.community">Community</a>
-        <a href="#notices" class="nav-link" data-i18n="nav.notices">Notices</a>
-        <a href="#grievance" class="nav-link" data-i18n="nav.grievance">Grievances</a>
-        <a href="#contacts" class="nav-link" data-i18n="nav.contacts">Directory</a>
-        <a href="#grievance" class="btn btn-primary btn-sm nav-cta" data-i18n="nav.report">Report Issue</a>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta" data-i18n="nav.contact">Contact Us</a>
       </nav>
     </div>
     <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
   </header>
 
   <main id="main-content">
-    <!-- Hero Section -->
+    <!-- 1. Home / Hero Section -->
     <section id="home" class="hero">
       <div class="container hero-grid">
         <div class="hero-content">
@@ -86,31 +85,31 @@
               <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
               <circle cx="12" cy="10" r="3"></circle>
             </svg>
-            <span data-i18n="hero.eyebrow">Connected Rural Community · హెచ్. మురవని</span>
+            <span data-i18n="hero.eyebrow">Pedda Kadubur Mandal · Kurnool District · Andhra Pradesh</span>
           </div>
 
-          <h1 data-i18n="hero.title">Smart Digital Gateway for H. Muravani</h1>
+          <h1 data-i18n="hero.title">Smart H Muravani Village Information Portal</h1>
           <p class="hero-lead" data-i18n="hero.lead">
-            Access Gram Panchayat services, read local announcements, report civic issues on MDR 117 and village wards, and find essential community contacts — all in one place.
+            Verified public information for H. Muravani (official Census/LGD record: Hissara Murvari / H Murvari) — featuring Census 2011 demographics, Gram Panchayat codes, schools, official government schemes, helplines, and direct links to government portals.
           </p>
 
           <div class="hero-actions">
-            <a href="#grievance" class="btn btn-primary" data-i18n="hero.ctaPrimary">Submit a Grievance</a>
-            <a href="#services" class="btn btn-outline" data-i18n="hero.ctaSecondary">Explore Services</a>
+            <a href="#about" class="btn btn-primary" data-i18n="hero.ctaPrimary">Explore Village Profile</a>
+            <a href="#schemes" class="btn btn-outline" data-i18n="hero.ctaSecondary">Government Schemes</a>
           </div>
 
           <div class="hero-highlights">
             <div class="mini-stat">
-              <strong data-i18n="hero.stat1Value">24/7</strong>
-              <span data-i18n="hero.stat1Label">Online issue logging</span>
+              <strong>518323</strong>
+              <span data-i18n="hero.stat1Label">Official PIN Code</span>
             </div>
             <div class="mini-stat">
-              <strong data-i18n="hero.stat2Value">MDR 117</strong>
-              <span data-i18n="hero.stat2Label">Main village road link</span>
+              <strong>593815</strong>
+              <span data-i18n="hero.stat2Label">LGD Village Code</span>
             </div>
             <div class="mini-stat">
-              <strong data-i18n="hero.stat3Value">EN / తె</strong>
-              <span data-i18n="hero.stat3Label">Bilingual interface</span>
+              <strong>204605</strong>
+              <span data-i18n="hero.stat3Label">Gram Panchayat Code</span>
             </div>
           </div>
         </div>
@@ -135,27 +134,463 @@
       </div>
     </section>
 
-    <!-- Announcement Ticker -->
-    <div class="ticker-strip" role="region" aria-label="Latest village alert">
+    <!-- Official Info Ticker -->
+    <div class="ticker-strip" role="region" aria-label="Verified data note">
       <div class="container ticker-inner">
-        <span class="ticker-label" data-i18n="ticker.label">Latest Update</span>
+        <span class="ticker-label" data-i18n="ticker.label">Verified Notice</span>
         <p class="ticker-text" data-i18n="ticker.text">
-          Gram Sabha meeting scheduled for next Monday at 10:00 AM near the Panchayat office — agenda includes road repair updates along MDR 117 and water tank maintenance.
+          All statistics on this portal reflect official Census 2011 records (latest published census) and verified public directory listings. No sample or invented figures are displayed.
         </p>
-        <a href="#notices" class="ticker-link" data-i18n="ticker.link">View all →</a>
+        <a href="https://kurnool.ap.gov.in" target="_blank" rel="noopener noreferrer" class="ticker-link" data-i18n="ticker.link">Kurnool District Portal ↗</a>
       </div>
     </div>
 
-    <!-- Services Section -->
+    <!-- 2. About Our Village -->
+    <section id="about" class="section section-tinted">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="about.kicker">About Our Village</span>
+            <h2 data-i18n="about.title">H. Muravani — Verified Profile &amp; Census Data</h2>
+          </div>
+          <p class="section-desc" data-i18n="about.desc">
+            Key geographic, administrative, demographic, educational, and infrastructure details from verified public sources.
+          </p>
+        </div>
+
+        <div class="overview-grid">
+          <div class="overview-copy">
+            <p data-i18n="about.intro">
+              H. Muravani (also listed in official Census and Local Government Directory records as Hissara Murvari / H Murvari) is a revenue village and Gram Panchayat in Pedda Kadubur Mandal, Kurnool District, Andhra Pradesh. It remains in Kurnool District following the April 2022 district reorganization and is part of the Mantralayam Assembly Constituency (No. 145) and Kurnool Parliamentary Constituency.
+            </p>
+
+            <div class="admin-grid" aria-label="Administrative profile">
+              <div class="admin-item">
+                <span class="admin-label" data-i18n="admin.mandal">Mandal / Block</span>
+                <strong>Pedda Kadubur</strong>
+              </div>
+              <div class="admin-item">
+                <span class="admin-label" data-i18n="admin.district">District &amp; State</span>
+                <strong>Kurnool, Andhra Pradesh</strong>
+              </div>
+              <div class="admin-item">
+                <span class="admin-label" data-i18n="admin.assembly">Assembly Constituency</span>
+                <strong>Mantralayam (No. 145)</strong>
+              </div>
+              <div class="admin-item">
+                <span class="admin-label" data-i18n="admin.parliament">Lok Sabha Constituency</span>
+                <strong>Kurnool</strong>
+              </div>
+              <div class="admin-item">
+                <span class="admin-label" data-i18n="admin.area">Geographical Area</span>
+                <strong>3,881 ha (38.81 sq. km)</strong>
+              </div>
+              <div class="admin-item">
+                <span class="admin-label" data-i18n="admin.distance">Key Distances</span>
+                <strong data-i18n="admin.distanceVal">~7 km to Pedda Kadubur / Yemmiganur · ~77 km to Kurnool</strong>
+              </div>
+              <div class="admin-item">
+                <span class="admin-label" data-i18n="admin.railway">Nearest Railway Station</span>
+                <strong>Adoni Railway Station (AD)</strong>
+              </div>
+              <div class="admin-item">
+                <span class="admin-label" data-i18n="admin.pincode">Branch Post Office</span>
+                <strong>H. Muravani BO · 518323</strong>
+              </div>
+            </div>
+
+            <div class="source-row">
+              <a href="https://lgdirectory.gov.in" target="_blank" rel="noopener noreferrer" class="source-link">
+                <span data-i18n="src.lgd">View Official Source: Local Government Directory (LGD) ↗</span>
+              </a>
+              <a href="https://kurnool.ap.gov.in" target="_blank" rel="noopener noreferrer" class="source-link">
+                <span data-i18n="src.kurnool">View Official Source: Kurnool District Portal ↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gram Panchayat, Education, Health, Infrastructure Cards -->
+        <div class="facilities-section">
+          <div class="sub-head">
+            <h3 data-i18n="infra.heading">Gram Panchayat, Education, Healthcare &amp; Infrastructure</h3>
+          </div>
+          <div class="infra-grid">
+            <article id="sarpanchDesk" class="infra-card leader-infra-card">
+              <div class="infra-icon green" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 21h18"></path>
+                  <path d="M5 21V7l7-4 7 4v14"></path>
+                  <path d="M9 21v-4h6v4"></path>
+                </svg>
+              </div>
+              <h4 data-i18n="gp.title">Gram Panchayat Leadership</h4>
+              <p class="infra-meta">LGD GP Code: <strong>204605</strong> · Peddakadabur Mandal Parishad</p>
+
+              <div class="leader-card compact-leader" role="region" aria-label="Sarpanch contact desk">
+                <div class="leader-avatar" aria-hidden="true">UJ</div>
+                <div class="leader-info">
+                  <span class="leader-badge" data-i18n="leader.badge">Present Sarpanch</span>
+                  <strong class="leader-name">U. JANARDHAN</strong>
+                  <span class="leader-sub" data-i18n="leader.sub">H. Muravani Gram Panchayat</span>
+                </div>
+              </div>
+
+              <div class="contact-desk-box">
+                <div class="desk-head">
+                  <strong data-i18n="desk.title">Contact Desk — Call / WhatsApp</strong>
+                  <span id="sarpanchPhoneStatus" class="desk-status" data-i18n="desk.noPhone">Number not added yet</span>
+                </div>
+                <textarea id="sarpanchMsg" rows="2" placeholder="Write a message for Sarpanch U. JANARDHAN (e.g., streetlight, water, or road issue)..." data-i18n-placeholder="desk.placeholder" aria-label="Message for Sarpanch U. JANARDHAN"></textarea>
+                <div class="desk-actions">
+                  <a id="sarpanchCallBtn" href="#sarpanchDesk" class="btn btn-outline btn-sm desk-btn">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.77.65 2.6a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.83.31 1.7.53 2.6.65A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    <span data-i18n="desk.call">Call</span>
+                  </a>
+                  <button type="button" id="sarpanchWhatsappBtn" class="btn btn-whatsapp btn-sm desk-btn">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                    </svg>
+                    <span data-i18n="desk.whatsapp">WhatsApp</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="unavailable-box">
+                <strong data-i18n="leader.noteTitle">Source &amp; Verification Note</strong>
+                <span data-i18n="gp.unavail">Sarpanch name provided by portal owner. Panchayat Secretary name and official phone are not verified from live government records here:</span>
+                <div class="source-row">
+                  <a href="https://egramswaraj.gov.in" target="_blank" rel="noopener noreferrer" class="source-link">eGramSwaraj ↗</a>
+                  <a href="https://sec.ap.gov.in" target="_blank" rel="noopener noreferrer" class="source-link">APSEC ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="infra-card">
+              <div class="infra-icon blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <h4 data-i18n="edu.title">Education Facilities</h4>
+              <ul class="detail-list">
+                <li><strong>ZPHS H. Muravani</strong> — Zilla Parishad High School (UDISE Code: <code>28212201008</code>)</li>
+                <li><strong>MPPS H. Muravani</strong> — Mandal Parishad Primary School (Classes 1–5)</li>
+              </ul>
+              <p class="infra-note" data-i18n="edu.note">Current teacher counts and enrollment figures: Information currently unavailable.</p>
+              <div class="source-row">
+                <a href="https://udiseplus.gov.in" target="_blank" rel="noopener noreferrer" class="source-link">
+                  <span data-i18n="src.udise">View Official Source: UDISE+ ↗</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="infra-card">
+              <div class="infra-icon rose" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                </svg>
+              </div>
+              <h4 data-i18n="health.title">Healthcare Facilities</h4>
+              <p data-i18n="health.desc">Served under the Pedda Kadubur block public health network, with emergency ambulance support via 108 and AP Health Helpline 104.</p>
+              <div class="unavailable-box">
+                <strong data-i18n="unavail.label">Information currently unavailable</strong>
+                <span data-i18n="health.unavail">Verified local PHC / sub-centre phone numbers, doctor roster, and exact timings are not publicly confirmed here.</span>
+                <div class="source-row">
+                  <a href="https://nha.gov.in" target="_blank" rel="noopener noreferrer" class="source-link">National Health Authority ↗</a>
+                  <a href="https://kurnool.ap.gov.in" target="_blank" rel="noopener noreferrer" class="source-link">Kurnool District ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="infra-card">
+              <div class="infra-icon sand" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 21l6-18h6l6 18"></path>
+                  <path d="M12 7v2M12 13v2"></path>
+                </svg>
+              </div>
+              <h4 data-i18n="roads.title">Roads, Water, Power &amp; Post</h4>
+              <ul class="detail-list">
+                <li><strong>Main Road:</strong> MDR 117 entrance lane (shown on homepage photograph)</li>
+                <li><strong>Post Office:</strong> H. Muravani Branch Office (BO), Delivery, Kurnool Postal Division, PIN <code>518323</code></li>
+              </ul>
+              <p class="infra-note" data-i18n="roads.unavail">Live drinking water schedule, streetlight status, and road repair updates: Information currently unavailable.</p>
+              <div class="source-row">
+                <a href="https://www.indiapost.gov.in" target="_blank" rel="noopener noreferrer" class="source-link">India Post ↗</a>
+                <a href="https://jaljeevanmission.gov.in/" target="_blank" rel="noopener noreferrer" class="source-link">Jal Jeevan Mission ↗</a>
+                <a href="https://www.apspdcl.in/" target="_blank" rel="noopener noreferrer" class="source-link">APSPDCL ↗</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Government Schemes -->
+    <section id="schemes" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="schemes.kicker">Public Welfare</span>
+            <h2 data-i18n="schemes.title">Government Schemes</h2>
+          </div>
+          <p class="section-desc" data-i18n="schemes.desc">
+            Direct links to official Government of India rural welfare portals for eligibility, status checks, and applications.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card scheme-card">
+            <div class="service-icon green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 20h10"></path>
+                <path d="M10 20c5.5-2.5.8-6.4 3-10"></path>
+                <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"></path>
+                <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"></path>
+              </svg>
+            </div>
+            <h3>PM-KISAN</h3>
+            <p data-i18n="sch1.desc">Central sector scheme providing direct income support to eligible landholding farmer families. Check beneficiary status and e-KYC on the official portal.</p>
+            <a href="https://pmkisan.gov.in/" target="_blank" rel="noopener noreferrer" class="card-link" data-i18n="sch.link">Visit Official Portal ↗</a>
+          </article>
+
+          <article class="service-card scheme-card">
+            <div class="service-icon sand" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 10.5L12 3l9 7.5"></path>
+                <path d="M5 9.5V20h14V9.5"></path>
+                <path d="M9 20v-6h6v6"></path>
+              </svg>
+            </div>
+            <h3>PMAY-G</h3>
+            <p data-i18n="sch2.desc">Pradhan Mantri Awaas Yojana – Gramin supports eligible rural households without pucca houses. Verify beneficiary lists and progress officially.</p>
+            <a href="https://pmayg.nic.in/" target="_blank" rel="noopener noreferrer" class="card-link" data-i18n="sch.link">Visit Official Portal ↗</a>
+          </article>
+
+          <article class="service-card scheme-card">
+            <div class="service-icon amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <h3>MGNREGA</h3>
+            <p data-i18n="sch3.desc">Mahatma Gandhi National Rural Employment Guarantee Act guarantees wage employment for eligible rural households. Check job cards and work records.</p>
+            <a href="https://nrega.nic.in/" target="_blank" rel="noopener noreferrer" class="card-link" data-i18n="sch.link">Visit Official Portal ↗</a>
+          </article>
+
+          <article class="service-card scheme-card">
+            <div class="service-icon blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+              </svg>
+            </div>
+            <h3>Jal Jeevan Mission</h3>
+            <p data-i18n="sch4.desc">National mission to provide safe and adequate drinking water through functional household tap connections in rural India.</p>
+            <a href="https://jaljeevanmission.gov.in/" target="_blank" rel="noopener noreferrer" class="card-link" data-i18n="sch.link">Visit Official Portal ↗</a>
+          </article>
+
+          <article class="service-card scheme-card">
+            <div class="service-icon rose" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+              </svg>
+            </div>
+            <h3>Ayushman Bharat (PM-JAY)</h3>
+            <p data-i18n="sch5.desc">National health protection scheme implemented by the National Health Authority (NHA). Check eligibility and empanelled hospitals online.</p>
+            <a href="https://pmjay.gov.in/" target="_blank" rel="noopener noreferrer" class="card-link" data-i18n="sch.link">Visit Official Portal ↗</a>
+          </article>
+
+          <article class="service-card scheme-card">
+            <div class="service-icon teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>Swachh Bharat Mission (G)</h3>
+            <p data-i18n="sch6.desc">Department of Drinking Water &amp; Sanitation initiative focused on rural sanitation, cleanliness, and solid/liquid waste management.</p>
+            <a href="https://sbm.gov.in/" target="_blank" rel="noopener noreferrer" class="card-link" data-i18n="sch.link">Visit Official Portal ↗</a>
+          </article>
+        </div>
+
+        <p class="sample-note center-note" data-i18n="schemes.note">
+          Beneficiary counts and local scheme sanction lists for H. Muravani are not reproduced here. Use the official portals above for live, verified records.
+        </p>
+      </div>
+    </section>
+
+    <!-- Electricity Bill Announcements Section -->
+    <section id="electricity" class="section section-tinted">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="elec.kicker">APSPDCL · Kurnool District</span>
+            <h2 data-i18n="elec.title">Electricity Bill Announcements</h2>
+          </div>
+          <p class="section-desc" data-i18n="elec.subtitle">
+            Stay updated with monthly electricity bills, payment reminders and power supply information.
+          </p>
+        </div>
+
+        <!-- Official Payment Portal Banner -->
+        <div class="card elec-cta-card">
+          <div class="elec-cta-left">
+            <div class="elec-cta-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <div>
+              <h3 data-i18n="elec.ctaTitle">Pay Your APSPDCL Electricity Bill Online</h3>
+              <p data-i18n="elec.ctaDesc">
+                Use your 13-digit Service Number on the official APSPDCL portal (Southern Power Distribution Company of Andhra Pradesh Ltd) to view your bill and pay securely. Always verify due dates and amounts directly on your official bill.
+              </p>
+            </div>
+          </div>
+          <div class="elec-cta-actions">
+            <a href="https://www.apspdcl.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+              <span data-i18n="elec.payBtn">Pay Electricity Bill</span> ↗
+            </a>
+            <a href="tel:1912" class="btn btn-outline btn-sm" data-i18n="elec.helpline">Power Helpline: 1912</a>
+          </div>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="filter-tabs elec-tabs" role="tablist" aria-label="Filter electricity announcements by category">
+          <button type="button" class="elec-filter-btn active" data-elec-filter="all" role="tab" aria-selected="true" data-i18n="elec.filterAll">All</button>
+          <button type="button" class="elec-filter-btn" data-elec-filter="bill-reminder" role="tab" aria-selected="false" data-i18n="elec.catReminder">Monthly Bill Reminder</button>
+          <button type="button" class="elec-filter-btn" data-elec-filter="last-date" role="tab" aria-selected="false" data-i18n="elec.catLastDate">Last Date for Bill Payment</button>
+          <button type="button" class="elec-filter-btn" data-elec-filter="shutdown" role="tab" aria-selected="false" data-i18n="elec.catShutdown">Power Shutdown Notice</button>
+          <button type="button" class="elec-filter-btn" data-elec-filter="maintenance" role="tab" aria-selected="false" data-i18n="elec.catMaintenance">Electricity Maintenance Updates</button>
+          <button type="button" class="elec-filter-btn" data-elec-filter="emergency" role="tab" aria-selected="false" data-i18n="elec.catEmergency">Emergency Electricity Updates</button>
+        </div>
+
+        <!-- Dynamic Announcement Cards (loaded from electricity-data.js) -->
+        <div id="electricityList" class="elec-grid" aria-live="polite"></div>
+
+        <p class="sample-note center-note" data-i18n="elec.note">
+          Announcements are managed in electricity-data.js. Due dates and bill amounts are shown only when officially confirmed — check apspdcl.in for your live bill.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. Village News & Announcements -->
+    <section id="notices" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="notices.kicker">Public Notice Board</span>
+            <h2 data-i18n="notices.title">Village News &amp; Announcements</h2>
+          </div>
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="noticeSearch" placeholder="Search your local notes..." data-i18n-placeholder="notices.searchPlaceholder" aria-label="Search local notes">
+          </div>
+        </div>
+
+        <!-- Official Notices Unavailable Banner -->
+        <div class="card official-news-box">
+          <div class="official-news-content">
+            <span class="verified-badge amber" data-i18n="news.officialBadge">Official Feed Status</span>
+            <h3 data-i18n="news.unavailTitle">Information currently unavailable</h3>
+            <p data-i18n="news.unavailDesc">
+              No live official Gram Panchayat news feed is connected to this static portal. Sample and demo announcements have been removed so only verified information is shown. Check official government portals for current notifications, Gram Sabha notices, tenders, and election updates:
+            </p>
+            <div class="source-row">
+              <a href="https://kurnool.ap.gov.in" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Kurnool District Notices ↗</a>
+              <a href="https://egramswaraj.gov.in" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">eGramSwaraj Portal ↗</a>
+              <a href="https://sec.ap.gov.in" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">AP State Election Commission ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Preserved Local Browser Announcement Composer -->
+        <form id="noticeForm" class="card notice-composer" novalidate>
+          <div class="composer-head">
+            <h3 data-i18n="noticeForm.heading">Post a Local Browser Note / Update</h3>
+            <span class="composer-note" data-i18n="noticeForm.note">Saved only on this device (not published officially)</span>
+          </div>
+          <div class="form-row composer-top">
+            <div class="form-group">
+              <label for="nTitle" data-i18n="noticeForm.title">Headline / Title *</label>
+              <input type="text" id="nTitle" required maxlength="120" placeholder="Enter headline..." data-i18n-placeholder="noticeForm.titlePlaceholder">
+            </div>
+            <div class="form-group">
+              <label for="nCategory" data-i18n="noticeForm.category">Category *</label>
+              <select id="nCategory" required>
+                <option value="panchayat" data-i18n="filter.panchayat">Panchayat</option>
+                <option value="utilities" data-i18n="filter.utilities">Utilities</option>
+                <option value="health" data-i18n="filter.health">Health</option>
+                <option value="agriculture" data-i18n="filter.agriculture">Agriculture</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="nContent" data-i18n="noticeForm.content">Details *</label>
+            <textarea id="nContent" rows="3" required placeholder="Type a local reminder or note to save in this browser..." data-i18n-placeholder="noticeForm.contentPlaceholder"></textarea>
+          </div>
+          <div class="composer-actions">
+            <button type="submit" class="btn btn-primary btn-sm" data-i18n="noticeForm.submit">Save Local Note</button>
+            <span id="noticeFeedback" class="composer-feedback" role="status" aria-live="polite" hidden></span>
+          </div>
+        </form>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter local notes by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">All</button>
+          <button type="button" class="filter-btn" data-filter="panchayat" role="tab" aria-selected="false" data-i18n="filter.panchayat">Panchayat</button>
+          <button type="button" class="filter-btn" data-filter="health" role="tab" aria-selected="false" data-i18n="filter.health">Health</button>
+          <button type="button" class="filter-btn" data-filter="agriculture" role="tab" aria-selected="false" data-i18n="filter.agriculture">Agriculture</button>
+          <button type="button" class="filter-btn" data-filter="utilities" role="tab" aria-selected="false" data-i18n="filter.utilities">Utilities</button>
+        </div>
+
+        <div id="noticeList" class="notices-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 5. Important Contacts -->
+    <section id="contacts" class="section section-tinted">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="contacts.kicker">Verified Helplines</span>
+            <h2 data-i18n="contacts.title">Important Contacts</h2>
+          </div>
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="contactSearch" placeholder="Search role or helpline..." data-i18n-placeholder="contacts.searchPlaceholder" aria-label="Search important contacts">
+          </div>
+        </div>
+
+        <div id="contactGrid" class="contacts-grid"></div>
+        <p class="sample-note center-note" data-i18n="contacts.note">
+          Only verified national, Andhra Pradesh state, and Kurnool District helpline numbers are shown. Village-specific phone numbers that could not be verified officially are marked "Information currently unavailable".
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. Village Services -->
     <section id="services" class="section">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-kicker" data-i18n="services.kicker">Citizen Services</span>
-            <h2 data-i18n="services.title">Essential Services at Your Fingertips</h2>
+            <span class="section-kicker" data-i18n="services.kicker">Official Digital Services</span>
+            <h2 data-i18n="services.title">Village Services</h2>
           </div>
           <p class="section-desc" data-i18n="services.desc">
-            Select a service category to jump directly to reporting, information, or local contacts.
+            Access official Andhra Pradesh and Government of India citizen service portals directly.
           </p>
         </div>
 
@@ -169,382 +604,131 @@
                 <line x1="16" y1="17" x2="8" y2="17"></line>
               </svg>
             </div>
-            <h3 data-i18n="svc1.title">e-Grama Certificates</h3>
-            <p data-i18n="svc1.desc">Guidance for birth, residence, and income certificate applications through the village secretariat.</p>
-            <a href="#contacts" class="card-link" data-i18n="svc.contactLink">Find office contact →</a>
+            <h3 data-i18n="svc1.title">AP Seva / Grama-Ward Sachivalayam</h3>
+            <p data-i18n="svc1.desc">Official Andhra Pradesh portal for citizen certificates and village/ward secretariat digital services.</p>
+            <a href="https://apseva.ap.gov.in" target="_blank" rel="noopener noreferrer" class="card-link" data-i18n="sch.link">Visit Official Portal ↗</a>
           </article>
 
           <article class="service-card">
             <div class="service-icon blue" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
               </svg>
             </div>
-            <h3 data-i18n="svc2.title">Drinking Water Supply</h3>
-            <p data-i18n="svc2.desc">Track tank cleaning notices, pipeline repairs, and report low-pressure or leakage issues by ward.</p>
-            <button type="button" class="card-link btn-link prefill-trigger" data-category="Water Supply" data-i18n="svc.reportLink">Report an issue →</button>
+            <h3 data-i18n="svc2.title">AP Public Grievance (Meekosam)</h3>
+            <p data-i18n="svc2.desc">Submit and track official government grievances in Andhra Pradesh online, or call toll-free helpline 1100.</p>
+            <a href="https://meekosam.ap.gov.in/" target="_blank" rel="noopener noreferrer" class="card-link" data-i18n="sch.link">Visit Official Portal ↗</a>
           </article>
 
           <article class="service-card">
             <div class="service-icon amber" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"></path>
-                <path d="M9 18h6"></path>
-                <path d="M10 22h4"></path>
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
               </svg>
             </div>
-            <h3 data-i18n="svc3.title">Electricity &amp; Streetlights</h3>
-            <p data-i18n="svc3.desc">Log non-working poles, loose overhead cables, or power outage complaints for quicker follow-up.</p>
-            <button type="button" class="card-link btn-link prefill-trigger" data-category="Streetlight & Power" data-i18n="svc.reportLink">Report an issue →</button>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon sand" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 21l6-18h6l6 18"></path>
-                <path d="M12 6v2"></path>
-                <path d="M12 11v2"></path>
-                <path d="M12 16v3"></path>
-              </svg>
-            </div>
-            <h3 data-i18n="svc4.title">Roads &amp; Sanitation</h3>
-            <p data-i18n="svc4.desc">Report potholes, drainage blockages, or roadside waste collection needs along MDR 117 and lanes.</p>
-            <button type="button" class="card-link btn-link prefill-trigger" data-category="Road & Drainage" data-i18n="svc.reportLink">Report an issue →</button>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon rose" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
-              </svg>
-            </div>
-            <h3 data-i18n="svc5.title">Health &amp; Anganwadi</h3>
-            <p data-i18n="svc5.desc">Immunization camp dates, maternal nutrition updates, and local health worker contact details.</p>
-            <a href="#notices" class="card-link" data-notice-filter="health" data-i18n="svc.healthLink">View health camps →</a>
+            <h3 data-i18n="svc3.title">APSPDCL Electricity Services</h3>
+            <p data-i18n="svc3.desc">Official electricity services, bill payments, and outage complaints for Kurnool District. Helpline: 1912.</p>
+            <a href="https://www.apspdcl.in/" target="_blank" rel="noopener noreferrer" class="card-link" data-i18n="sch.link">Visit Official Portal ↗</a>
           </article>
 
           <article class="service-card">
             <div class="service-icon teal" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M7 20h10"></path>
-                <path d="M10 20c5.5-2.5.8-6.4 3-10"></path>
-                <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"></path>
-                <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"></path>
+                <path d="M3 21h18"></path>
+                <path d="M5 21V7l7-4 7 4v14"></path>
               </svg>
             </div>
-            <h3 data-i18n="svc6.title">Agriculture &amp; Weather</h3>
-            <p data-i18n="svc6.desc">Seed distribution notices, crop advisory camps, and seasonal irrigation reminders for farmers.</p>
-            <a href="#notices" class="card-link" data-notice-filter="agriculture" data-i18n="svc.agriLink">View farm updates →</a>
+            <h3 data-i18n="svc4.title">eGramSwaraj Panchayat Portal</h3>
+            <p data-i18n="svc4.desc">Official Ministry of Panchayati Raj portal for Gram Panchayat profiles, development plans, and financial reports (GP Code: 204605).</p>
+            <a href="https://egramswaraj.gov.in" target="_blank" rel="noopener noreferrer" class="card-link" data-i18n="sch.link">Visit Official Portal ↗</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon sand" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <h3 data-i18n="svc5.title">India Post (PIN 518323)</h3>
+            <p data-i18n="svc5.desc">Official postal tracking, savings schemes, and branch locator for H. Muravani Branch Office (Kurnool Postal Division).</p>
+            <a href="https://www.indiapost.gov.in" target="_blank" rel="noopener noreferrer" class="card-link" data-i18n="sch.link">Visit Official Portal ↗</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon rose" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="svc6.title">UDISE+ School Directory</h3>
+            <p data-i18n="svc6.desc">Official Ministry of Education school directory. Search ZPHS H. Muravani using UDISE code 28212201008.</p>
+            <a href="https://udiseplus.gov.in" target="_blank" rel="noopener noreferrer" class="card-link" data-i18n="sch.link">Visit Official Portal ↗</a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Village Overview / Stats Section -->
-    <section id="overview" class="section section-tinted">
+    <!-- 7. Contact Us -->
+    <section id="contact" class="section section-tinted">
       <div class="container">
-        <div class="overview-grid">
-          <div class="overview-copy">
-            <span class="section-kicker" data-i18n="overview.kicker">Village Snapshot</span>
-            <h2 data-i18n="overview.title">Rooted in Tradition, Moving Toward Smart Governance</h2>
-            <p data-i18n="overview.desc">
-              H. Muravani (హెచ్. మురవని) is a scenic rural community framed by greenery and distant hills, connected through the MDR 117 road corridor. This portal brings transparent communication, timely civic reporting, and digital convenience to every household.
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="contact.kicker">Get In Touch</span>
+            <h2 data-i18n="contact.title">Contact Us</h2>
+          </div>
+          <p class="section-desc" data-i18n="contact.desc">
+            Official postal &amp; district addresses for H. Muravani, plus a local browser note logger (for official grievances, always use AP Meekosam / PGRS or call 1100).
+          </p>
+        </div>
+
+        <div class="contact-overview-grid">
+          <div class="card address-card">
+            <span class="verified-badge" data-i18n="addr.villageBadge">Village Postal Address</span>
+            <h3>H. Muravani Branch Office (BO)</h3>
+            <p class="address-text">
+              H. Muravani (Hissara Murvari)<br>
+              Pedda Kadubur Mandal<br>
+              Kurnool District, Andhra Pradesh – <strong>518323</strong>
             </p>
-            <ul class="check-list">
-              <li data-i18n="overview.point1">Dedicated ward-wise civic issue tracking</li>
-              <li data-i18n="overview.point2">Centralized notices for Panchayat, health, and farming</li>
-              <li data-i18n="overview.point3">Simple bilingual interface designed for mobile phones</li>
-            </ul>
-            <div class="leader-card" role="region" aria-label="Present Sarpanch information">
-              <div class="leader-avatar" aria-hidden="true">J</div>
-              <div class="leader-info">
-                <span class="leader-badge" data-i18n="leader.badge">Present Sarpanch</span>
-                <strong class="leader-name" data-i18n="leader.name">Janardhan</strong>
-                <span class="leader-sub" data-i18n="leader.sub">H. Muravani Gram Panchayat</span>
-              </div>
-              <a href="#grievance" class="btn btn-outline btn-sm leader-cta" data-i18n="leader.cta">Contact Desk</a>
+            <div class="source-row">
+              <a href="https://www.indiapost.gov.in" target="_blank" rel="noopener noreferrer" class="source-link">India Post ↗</a>
+              <a href="https://lgdirectory.gov.in" target="_blank" rel="noopener noreferrer" class="source-link">LGD Code: 593815 ↗</a>
             </div>
-            <p class="sample-note" data-i18n="overview.note">
-              Note: Metrics shown are sample placeholders for this demo portal. Replace them with official Gram Panchayat census figures.
+          </div>
+
+          <div class="card address-card">
+            <span class="verified-badge" data-i18n="addr.districtBadge">District Administration</span>
+            <h3>Kurnool District Collectorate</h3>
+            <p class="address-text">
+              District Collector Office, Madhava Nagar,<br>
+              Alluri Sitarama Raju Nagar,<br>
+              Kurnool – <strong>518002</strong>, Andhra Pradesh
             </p>
-          </div>
-
-          <div class="stats-grid" aria-label="Village statistics">
-            <div class="stat-card">
-              <span class="stat-number" data-count="896">896</span>
-              <span class="stat-label" data-i18n="stat.households">Families</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-number" data-count="3800">3,800</span>
-              <span class="stat-label" data-i18n="stat.residents">Residents</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-number">6</span>
-              <span class="stat-label" data-i18n="stat.wards">Active Wards</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-number">100%</span>
-              <span class="stat-label" data-i18n="stat.mobile">Mobile-Ready Portal</span>
+            <div class="source-row">
+              <a href="https://kurnool.ap.gov.in" target="_blank" rel="noopener noreferrer" class="source-link">kurnool.ap.gov.in ↗</a>
+              <a href="https://meekosam.ap.gov.in/" target="_blank" rel="noopener noreferrer" class="source-link">Official Grievance Portal ↗</a>
             </div>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- Village Population & Statistics Section -->
-    <section id="population" class="section">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="section-kicker" data-i18n="pop.kicker">Demographics</span>
-            <h2 data-i18n="pop.title">Village Population &amp; Statistics</h2>
-          </div>
-          <p class="section-desc" data-i18n="pop.desc">
-            Overview of H. Muravani's residents, houses, and families at a glance.
-          </p>
-        </div>
-
-        <div class="pop-grid" aria-label="Village population and demographic statistics">
-          <article class="pop-card pop-span-4 pop-featured">
-            <div class="pop-card-top">
-              <div class="pop-icon green" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
-                  <circle cx="9" cy="7" r="4"></circle>
-                  <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
-                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                </svg>
-              </div>
-              <span class="pop-pill" data-i18n="pop.pillTotal">All Residents</span>
-            </div>
-            <div class="pop-value" data-count="3800">3,800</div>
-            <h3 data-i18n="pop.totalPopulation">Total Population</h3>
-            <p data-i18n="pop.totalPopulationDesc">Total number of people living in the village.</p>
-          </article>
-
-          <article class="pop-card pop-span-4">
-            <div class="pop-card-top">
-              <div class="pop-icon sand" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 10.5L12 3l9 7.5"></path>
-                  <path d="M5 9.5V20h14V9.5"></path>
-                  <path d="M9 20v-6h6v6"></path>
-                </svg>
-              </div>
-              <span class="pop-pill" data-i18n="pop.pillWards">6 Wards</span>
-            </div>
-            <div class="pop-value" data-count="2632">2,632</div>
-            <h3 data-i18n="pop.totalHouses">Total Houses</h3>
-            <p data-i18n="pop.totalHousesDesc">Total number of houses in the village.</p>
-          </article>
-
-          <article class="pop-card pop-span-4">
-            <div class="pop-card-top">
-              <div class="pop-icon amber" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="9" cy="7" r="3"></circle>
-                  <path d="M3 20v-1a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v1"></path>
-                  <circle cx="17" cy="9" r="2.2"></circle>
-                  <path d="M16.5 14.3a4 4 0 0 1 4.5 4V20"></path>
-                </svg>
-              </div>
-              <span class="pop-pill" data-i18n="pop.pillAvg">~4.2 / family</span>
-            </div>
-            <div class="pop-value" data-count="896">896</div>
-            <h3 data-i18n="pop.totalFamilies">Total Families</h3>
-            <p data-i18n="pop.totalFamiliesDesc">Total number of families living in the village.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Community Hub: Village Facilities & Priority Poll -->
-    <section id="community" class="section section-tinted">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="section-kicker" data-i18n="community.kicker">Community Pulse</span>
-            <h2 data-i18n="community.title">Inside H. Muravani &amp; Priority Poll</h2>
-          </div>
-          <p class="section-desc" data-i18n="community.desc">
-            Explore key local spots across the village and cast your vote on the next priority improvement.
-          </p>
-        </div>
-
-        <div class="community-grid">
-          <div class="facilities-grid" aria-label="Key village facilities and landmarks">
-            <article class="facility-card">
-              <div class="facility-icon green" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 21l6-18h6l6 18"></path>
-                  <path d="M12 7v2M12 13v2"></path>
-                </svg>
-              </div>
-              <div>
-                <h3 data-i18n="fac1.title">MDR 117 Main Road</h3>
-                <p data-i18n="fac1.desc">Primary entrance corridor connecting the village with nearby towns.</p>
-              </div>
-            </article>
-
-            <article class="facility-card">
-              <div class="facility-icon sand" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 21h18"></path>
-                  <path d="M5 21V7l7-4 7 4v14"></path>
-                  <path d="M9 21v-4h6v4"></path>
-                </svg>
-              </div>
-              <div>
-                <h3 data-i18n="fac2.title">Gram Panchayat Office</h3>
-                <p data-i18n="fac2.desc">Central hub for citizen certificates, Gram Sabha, and local records.</p>
-              </div>
-            </article>
-
-            <article class="facility-card">
-              <div class="facility-icon blue" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
-                </svg>
-              </div>
-              <div>
-                <h3 data-i18n="fac3.title">Community Water Tank</h3>
-                <p data-i18n="fac3.desc">Overhead drinking water storage serving village wards regularly.</p>
-              </div>
-            </article>
-
-            <article class="facility-card">
-              <div class="facility-icon rose" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-                </svg>
-              </div>
-              <div>
-                <h3 data-i18n="fac4.title">School &amp; Anganwadi</h3>
-                <p data-i18n="fac4.desc">Primary education, nutrition support, and child immunization center.</p>
-              </div>
-            </article>
-
-            <article class="facility-card">
-              <div class="facility-icon amber" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"></path>
-                  <path d="M9 18h6M10 22h4"></path>
-                </svg>
-              </div>
-              <div>
-                <h3 data-i18n="fac5.title">Streetlight Network</h3>
-                <p data-i18n="fac5.desc">Evening illumination along main lanes and ward crossings.</p>
-              </div>
-            </article>
-
-            <article class="facility-card">
-              <div class="facility-icon teal" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 20l5-9 4 6 3-4 6 7H3z"></path>
-                </svg>
-              </div>
-              <div>
-                <h3 data-i18n="fac6.title">Green Hills &amp; Fields</h3>
-                <p data-i18n="fac6.desc">Scenic farmland backdrop surrounding the H. Muravani settlement.</p>
-              </div>
-            </article>
-          </div>
-
-          <div class="card poll-card">
-            <div class="poll-head">
-              <span class="poll-badge" data-i18n="poll.badge">Community Poll</span>
-              <span id="pollTotalVotes" class="poll-total">0 votes</span>
-            </div>
-            <h3 data-i18n="poll.question">Which village upgrade should be prioritized next?</h3>
-            <p class="poll-sub" data-i18n="poll.sub">Tap an option to vote. Your choice is saved locally in this browser.</p>
-            <div id="pollOptions" class="poll-options" role="group" aria-label="Village priority poll options"></div>
-            <button type="button" id="pollChangeBtn" class="card-link btn-link poll-reset-btn" hidden data-i18n="poll.change">Change my vote</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Notices Section -->
-    <section id="notices" class="section">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="section-kicker" data-i18n="notices.kicker">Public Notice Board</span>
-            <h2 data-i18n="notices.title">Announcements &amp; Local Updates</h2>
-          </div>
-          <div class="search-box">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-            <input type="search" id="noticeSearch" placeholder="Search notices..." data-i18n-placeholder="notices.searchPlaceholder" aria-label="Search village notices">
-          </div>
-        </div>
-
-        <form id="noticeForm" class="card notice-composer" novalidate>
-          <div class="composer-head">
-            <h3 data-i18n="noticeForm.heading">Post an Announcement or Local Update</h3>
-            <span class="composer-note" data-i18n="noticeForm.note">Saved in this browser</span>
-          </div>
-          <div class="form-row composer-top">
-            <div class="form-group">
-              <label for="nTitle" data-i18n="noticeForm.title">Headline / Title *</label>
-              <input type="text" id="nTitle" required maxlength="120" placeholder="e.g., Water supply maintenance tomorrow" data-i18n-placeholder="noticeForm.titlePlaceholder">
-            </div>
-            <div class="form-group">
-              <label for="nCategory" data-i18n="noticeForm.category">Category *</label>
-              <select id="nCategory" required>
-                <option value="panchayat" data-i18n="filter.panchayat">Panchayat</option>
-                <option value="utilities" data-i18n="filter.utilities">Utilities</option>
-                <option value="health" data-i18n="filter.health">Health</option>
-                <option value="agriculture" data-i18n="filter.agriculture">Agriculture</option>
-              </select>
-            </div>
-          </div>
-          <div class="form-group">
-            <label for="nContent" data-i18n="noticeForm.content">Announcement Details *</label>
-            <textarea id="nContent" rows="3" required placeholder="Type your announcement or local update here..." data-i18n-placeholder="noticeForm.contentPlaceholder"></textarea>
-          </div>
-          <div class="composer-actions">
-            <button type="submit" class="btn btn-primary btn-sm" data-i18n="noticeForm.submit">Publish Announcement</button>
-            <span id="noticeFeedback" class="composer-feedback" role="status" aria-live="polite" hidden></span>
-          </div>
-        </form>
-
-        <div class="filter-tabs" role="tablist" aria-label="Filter notices by category">
-          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">All</button>
-          <button type="button" class="filter-btn" data-filter="panchayat" role="tab" aria-selected="false" data-i18n="filter.panchayat">Panchayat</button>
-          <button type="button" class="filter-btn" data-filter="health" role="tab" aria-selected="false" data-i18n="filter.health">Health</button>
-          <button type="button" class="filter-btn" data-filter="agriculture" role="tab" aria-selected="false" data-i18n="filter.agriculture">Agriculture</button>
-          <button type="button" class="filter-btn" data-filter="utilities" role="tab" aria-selected="false" data-i18n="filter.utilities">Utilities</button>
-        </div>
-
-        <div id="noticeList" class="notices-grid" aria-live="polite"></div>
-      </div>
-    </section>
-
-    <!-- Grievance & Feedback Section -->
-    <section id="grievance" class="section section-tinted">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="section-kicker" data-i18n="grievance.kicker">Citizen Helpdesk</span>
-            <h2 data-i18n="grievance.title">Report an Issue or Track Requests</h2>
-          </div>
-          <p class="section-desc" data-i18n="grievance.desc">
-            Submissions are saved locally in your browser for this demo and assigned a tracking ID immediately.
-          </p>
-        </div>
-
-        <div class="grievance-grid">
+        <div class="grievance-grid contact-tools-grid">
           <form id="grievanceForm" class="card form-card" novalidate>
-            <h3 data-i18n="form.heading">Submit a Civic Request</h3>
+            <div class="composer-head">
+              <h3 data-i18n="form.heading">Log a Local Issue Note</h3>
+              <span class="composer-note" data-i18n="noticeForm.note">Saved only on this device (not published officially)</span>
+            </div>
+            <p class="form-disclaimer">
+              <span data-i18n="form.disclaimer">This form stores notes locally in your browser only. For official complaints to the Government of Andhra Pradesh, submit on</span>
+              <a href="https://meekosam.ap.gov.in/" target="_blank" rel="noopener noreferrer" class="inline-link">meekosam.ap.gov.in ↗</a>
+              <span data-i18n="form.disclaimerOr">or call <strong>1100</strong>.</span>
+            </p>
 
             <div class="form-row">
               <div class="form-group">
                 <label for="gName" data-i18n="form.name">Full Name *</label>
-                <input type="text" id="gName" required placeholder="e.g., Ramesh Kumar">
+                <input type="text" id="gName" required placeholder="Enter your name">
               </div>
               <div class="form-group">
                 <label for="gPhone" data-i18n="form.phone">Mobile Number *</label>
@@ -554,16 +738,8 @@
 
             <div class="form-row">
               <div class="form-group">
-                <label for="gWard" data-i18n="form.ward">Ward / Area *</label>
-                <select id="gWard" required>
-                  <option value="">Select ward</option>
-                  <option value="Ward 1 - MDR 117 Entrance">Ward 1 - MDR 117 Entrance</option>
-                  <option value="Ward 2 - Main Lane">Ward 2 - Main Lane</option>
-                  <option value="Ward 3 - School Road">Ward 3 - School Road</option>
-                  <option value="Ward 4 - East Colony">Ward 4 - East Colony</option>
-                  <option value="Ward 5 - West Colony">Ward 5 - West Colony</option>
-                  <option value="Ward 6 - Hill Side">Ward 6 - Hill Side</option>
-                </select>
+                <label for="gWard" data-i18n="form.ward">Area / Landmark *</label>
+                <input type="text" id="gWard" required placeholder="e.g., Near MDR 117 entrance signboard">
               </div>
               <div class="form-group">
                 <label for="gCategory" data-i18n="form.category">Category *</label>
@@ -581,53 +757,40 @@
 
             <div class="form-group">
               <label for="gDescription" data-i18n="form.description">Issue Details *</label>
-              <textarea id="gDescription" rows="4" required placeholder="Describe the location landmark and the issue briefly..."></textarea>
+              <textarea id="gDescription" rows="3" required placeholder="Describe the location landmark and the issue briefly..."></textarea>
             </div>
 
-            <button type="submit" class="btn btn-primary btn-block" data-i18n="form.submit">Submit Request</button>
+            <button type="submit" class="btn btn-primary btn-block" data-i18n="form.submit">Save Local Request</button>
             <div id="formFeedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
           </form>
 
           <div class="card tracker-card">
             <div class="tracker-head">
-              <h3 data-i18n="tracker.heading">Recent Requests</h3>
-              <button type="button" id="clearTicketsBtn" class="text-danger-btn" data-i18n="tracker.clear">Reset demo list</button>
+              <h3 data-i18n="tracker.heading">Saved Local Requests</h3>
+              <button type="button" id="clearTicketsBtn" class="text-danger-btn" data-i18n="tracker.clear">Clear all</button>
             </div>
-            <div id="ticketStatusBar" class="status-pills" role="tablist" aria-label="Filter requests by status"></div>
+            <div id="ticketStatusBar" class="status-pills" role="tablist" aria-label="Filter saved requests by status"></div>
             <div class="search-box compact">
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <circle cx="11" cy="11" r="8"></circle>
                 <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
               </svg>
-              <input type="search" id="ticketSearch" placeholder="Track by ID (e.g., MRV-1001) or keyword..." data-i18n-placeholder="tracker.searchPlaceholder" aria-label="Search submitted tickets">
+              <input type="search" id="ticketSearch" placeholder="Search saved ID or keyword..." data-i18n-placeholder="tracker.searchPlaceholder" aria-label="Search saved requests">
             </div>
             <div id="ticketList" class="ticket-list" aria-live="polite"></div>
+
+            <!-- Preserved Local Browser Feedback Poll (Starts at 0 — no fake votes) -->
+            <div class="poll-embedded">
+              <div class="poll-head">
+                <span class="poll-badge" data-i18n="poll.badge">Local Feedback Poll</span>
+                <span id="pollTotalVotes" class="poll-total">0 votes</span>
+              </div>
+              <p class="poll-question-sm" data-i18n="poll.question">Which village upgrade matters most to you?</p>
+              <div id="pollOptions" class="poll-options" role="group" aria-label="Local priority poll options"></div>
+              <button type="button" id="pollChangeBtn" class="card-link btn-link poll-reset-btn" hidden data-i18n="poll.change">Change my vote</button>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- Local Directory / Contacts Section -->
-    <section id="contacts" class="section">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="section-kicker" data-i18n="contacts.kicker">Quick Directory</span>
-            <h2 data-i18n="contacts.title">Village Office &amp; Emergency Contacts</h2>
-          </div>
-          <div class="search-box">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-            <input type="search" id="contactSearch" placeholder="Search role or service..." data-i18n-placeholder="contacts.searchPlaceholder" aria-label="Search directory contacts">
-          </div>
-        </div>
-
-        <div id="contactGrid" class="contacts-grid"></div>
-        <p class="sample-note center-note" data-i18n="contacts.note">
-          Standard national emergency numbers (112, 108, 101) are active across India. Village office contact numbers below are sample placeholders — update with official local numbers.
-        </p>
       </div>
     </section>
   </main>
@@ -645,37 +808,44 @@
             </svg>
           </span>
           <span class="brand-text">
-            <strong>H. Muravani</strong>
-            <small>హెచ్. మురవని · Smart Village Portal</small>
+            <strong>Smart H Muravani</strong>
+            <small>హెచ్. మురవని · Pedda Kadubur, Kurnool</small>
           </span>
         </div>
         <p data-i18n="footer.desc">
-          A clean, citizen-friendly community web portal built for H. Muravani residents to access services, local announcements, and grievance tracking.
+          An unofficial community information portal compiling verified public data and official government links for H. Muravani, Kurnool District, Andhra Pradesh.
         </p>
       </div>
 
       <div>
         <h4 data-i18n="footer.quickLinks">Quick Links</h4>
         <ul class="footer-links">
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#schemes" data-i18n="nav.schemes">Schemes</a></li>
+          <li><a href="#electricity" data-i18n="nav.electricity">Electricity Updates</a></li>
+          <li><a href="#notices" data-i18n="nav.notices">News</a></li>
+          <li><a href="#contacts" data-i18n="nav.contacts">Contacts</a></li>
           <li><a href="#services" data-i18n="nav.services">Services</a></li>
-          <li><a href="#population" data-i18n="nav.population">Population</a></li>
-          <li><a href="#notices" data-i18n="nav.notices">Notices</a></li>
-          <li><a href="#grievance" data-i18n="nav.grievance">Grievances</a></li>
-          <li><a href="#contacts" data-i18n="nav.contacts">Directory</a></li>
         </ul>
       </div>
 
       <div>
-        <h4 data-i18n="footer.location">Village Location</h4>
-        <p class="footer-text">H. Muravani (హెచ్. మురవని)<br>Main Road: MDR 117<br>Gram Panchayat Secretariat</p>
+        <h4 data-i18n="footer.sources">Official Portals</h4>
+        <ul class="footer-links">
+          <li><a href="https://kurnool.ap.gov.in" target="_blank" rel="noopener noreferrer">Kurnool District ↗</a></li>
+          <li><a href="https://censusindia.gov.in" target="_blank" rel="noopener noreferrer">Census of India ↗</a></li>
+          <li><a href="https://lgdirectory.gov.in" target="_blank" rel="noopener noreferrer">Local Govt Directory ↗</a></li>
+          <li><a href="https://egramswaraj.gov.in" target="_blank" rel="noopener noreferrer">eGramSwaraj ↗</a></li>
+          <li><a href="https://meekosam.ap.gov.in/" target="_blank" rel="noopener noreferrer">AP Meekosam / PGRS ↗</a></li>
+        </ul>
         <button type="button" id="sharePortalBtn" class="share-btn" data-i18n="footer.share">Share this portal</button>
       </div>
     </div>
 
     <div class="footer-bottom">
       <div class="container footer-bottom-inner">
-        <span>© <span id="currentYear"></span> H. Muravani Smart Village Portal</span>
-        <span data-i18n="footer.demoNotice">Community portal template — sample data shown for preview.</span>
+        <span>© <span id="currentYear"></span> Smart H Muravani</span>
+        <span data-i18n="footer.disclaimer">Verified public sources linked throughout · Not an official government website.</span>
       </div>
     </div>
   </footer>
@@ -684,7 +854,7 @@
   <div id="noticeModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="noticeModalTitle" hidden>
     <div class="modal-backdrop" data-close="noticeModal"></div>
     <div class="modal-dialog">
-      <button type="button" class="modal-close" data-close="noticeModal" aria-label="Close notice details">&times;</button>
+      <button type="button" class="modal-close" data-close="noticeModal" aria-label="Close note details">&times;</button>
       <div class="modal-meta">
         <span id="noticeModalTag" class="badge"></span>
         <span id="noticeModalDate" class="meta-date"></span>
@@ -717,6 +887,7 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
+  <script src="electricity-data.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
